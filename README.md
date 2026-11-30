@@ -15,6 +15,7 @@ ME 338 Project
 
 ### Resources
 [Steering Video](https://www.youtube.com/watch?v=vlSZeEDv-VY) <br>
+[We should do this for steering](https://www.youtube.com/watch?v=-kiGqLljt_8)<br>
 [Cool Design](https://www.youtube.com/watch?v=KSIvDbwBDEk&t=1220s) <br>
 [Another Cool Design](https://youtu.be/pdKnIPH3JQs?si=N4vtYY0bQNxJWPUr)
 
@@ -23,3 +24,7 @@ ME 338 Project
 [Battery](https://grabcad.com/library/pack-batterie-nimh-1) <br>
 [Servo Motor](https://grabcad.com/library/futaba-s3003-1) <br>
 [Controller](https://grabcad.com/library/hobbywing-quicrun-1060-brushed-esc-1)
+
+### Hardware
+[Servo screws](https://www.mcmaster.com/90190A107/) <br>
+[DC motor screws](https://www.mcmaster.com/92095A287/)
