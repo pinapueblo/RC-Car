@@ -1,2 +1,5 @@
 # SolidWorks lock/temp files
 ~$*
+
+# Python cache
+__pycache__/
