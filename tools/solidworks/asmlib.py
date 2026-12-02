@@ -1,7 +1,7 @@
 from swlib import *
 import pickle
 import os
-AN=os.environ.get("ASM","V6_RCAssembly_RevB")
+AN=os.environ.get("ASM","V7_RCAssembly_RevB")
 asm=doc_by_path(REPO+AN+".SLDASM"); activate(asm)
 REFS=pickle.load(open(os.environ.get("REFS","refs_v6b.pkl"),"rb")) if os.path.exists(os.environ.get("REFS","refs_v6b.pkl")) else {}
 def comp(name):
