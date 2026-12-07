@@ -13,6 +13,7 @@ The file name ends in the quantity needed for one car.
 | `V7_SteeringGuide x1.3mf` | 1 | Rack support plate + rear block + end-stop key, 2 × M3 counterbored |
 | `V7_Spacer_FrontHub_5.2x9x20.4 x2.3mf` | 2 | Unchanged from V5 |
 | `V7_Washer_Race_5.2x7x1 x3.3mf` | 3 | Unchanged from V5 |
+| `V7_Adapter_Bearing_11to14x5 x6.3mf` | 6 (+2 spares) | **Added 2026-12-03.** Sleeve OD 14.0 / ID 11.15 × 5.0 that lets the 685-2RS bearings (5×11×5) sit in the old Ø14.15 × 5 seats, so the chassis and arms don't need reprinting. Wall 1.43 mm. 0.3 bore and 0.2 OD chamfers on both ends. Print standing on an end face (axis vertical) so the bore stays round |
 | `check_if_printed/…` | 4 + 1 | Same sleeves as V5 (no material in CAD) |
 
 V5 parts **not** used in V6/V7: `FrontAxle` (tie rod) and `ServoHorn`.
@@ -39,6 +40,7 @@ The tie-rod M5 screws, washers and nyloc nuts from V5 are no longer needed.
 
 ## Assembly order
 
+0. **Bearings (685-2RS, 5×11×5):** press a bearing into each adapter first, then press the adapter into the old 605 seat (2 rear chassis seats, 4 knuckle seats), flush with the seat floor, the same place the 605 sat. If an adapter is loose in a seat, use a drop of CA on its outside only, and keep glue away from the bearing seals.
 1. Heat-set the two M3 inserts into the chassis underside, behind the nose (X ±7, 49 mm behind the front edge).
 2. Press the pins into the arm levers, flush with the top face of the lever.
 3. Fit the arms on the kingpins as in V5.
