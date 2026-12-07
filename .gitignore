@@ -9,3 +9,17 @@ tools/
 
 # Design-notebook screenshots (local only)
 screenshots/
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# SolidWorks backups / autorecover
+*.SLDBAK
+*_swbak*
+swxauto*
+
+# Slicer output (keep the .3mf, not machine code)
+*.gcode
+*.bgcode

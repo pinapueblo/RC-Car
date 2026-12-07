@@ -1,6 +1,20 @@
 # RC-Car
 ME 338 Project
 
+### Repo layout
+
+| Where | What |
+|---|---|
+| repo root | **Current car**: `V6_RCAssembly_RevB.SLDASM` and its printed parts (`V6_*.SLDPRT`) |
+| `misc/` | Purchased and standard parts (Uxcell gears, servo, motor, ESC, battery, wheels, bearings, screws, nuts) |
+| `print/V6/` | Current print set (3MF, quantity in the file name) and assembly notes, see its README |
+| `print/V5/`, `print/V7/` | Older print sets, kept for reference |
+| `print/tests/` | Fit tests and trial prints, not part of the car |
+| `obsolete/` | Superseded CAD (`V5/`, `V7/`, older revisions, teammates' early uploads) |
+| `Design Notebook/`, `Simulation Results/` | Calcs, reports, simulation write-ups |
+
+Current version: **V6** (under-deck rack and pinion, servo screwed onto two posts, 685-2RS bearings in printed adapters). V7 (bolted servo frame) was dropped on 2026-12-07 and is archived in `obsolete/V7/`.
+
 ### Bill Of Materials
 [BOM](https://docs.google.com/spreadsheets/d/1Z6zGjWq9Jzk4UMNlMn4tsC_-XXKfH0QGCaM3dz59_fk/edit?usp=sharing)
 
