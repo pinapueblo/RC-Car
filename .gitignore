@@ -4,12 +4,6 @@
 # Python cache
 __pycache__/
 
-# Local tooling
-tools/
-
-# Design-notebook screenshots (local only)
-screenshots/
-
 # OS junk
 Thumbs.db
 desktop.ini
