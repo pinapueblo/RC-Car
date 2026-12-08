@@ -18,6 +18,19 @@ Current version: **V6** (under-deck rack and pinion, servo screwed onto two post
 ### Bill Of Materials
 [BOM](https://docs.google.com/spreadsheets/d/1Z6zGjWq9Jzk4UMNlMn4tsC_-XXKfH0QGCaM3dz59_fk/edit?usp=sharing)
 
+### Final CAD Model
+<img width="949" height="743" alt="image" src="https://github.com/user-attachments/assets/715467c8-76ff-4b7f-ad40-9faff8f6c941" />
+
+### Final Build
+<img width="576" height="768" alt="finalcar" src="https://github.com/user-attachments/assets/37d865bf-b4f2-4325-a9b8-7adb124173b3" />
+
+### Car in Action! 🚗
+We were able to achieve 3 laps in ~29 seconds, roughly 67.78% faster than our goal time of 90 seconds.
+
+https://github.com/user-attachments/assets/31fe4327-15bb-4aee-b3cc-20c6e7aa2bb8
+
+
+
 ### Provided Components List
 
 - Remote Control (Spektrum RC DX3 Smart 3-Channel DSMR Transmitter) <br>
