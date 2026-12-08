@@ -42,7 +42,7 @@ https://github.com/user-attachments/assets/31fe4327-15bb-4aee-b3cc-20c6e7aa2bb8
 
 ### Resources
 [Steering Video](https://www.youtube.com/watch?v=vlSZeEDv-VY) <br>
-[We should do this for steering](https://www.youtube.com/watch?v=-kiGqLljt_8)<br>
+[Steering Inspiration](https://www.youtube.com/watch?v=-kiGqLljt_8)<br>
 [Cool Design](https://www.youtube.com/watch?v=KSIvDbwBDEk&t=1220s) <br>
 [Another Cool Design](https://youtu.be/pdKnIPH3JQs?si=N4vtYY0bQNxJWPUr)
 
